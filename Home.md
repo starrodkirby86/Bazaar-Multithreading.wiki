@@ -1,0 +1,2 @@
+# Introduction
+The Bazaar is a simulation of a buying-selling market with people wanting to earn a profit. This uses basic multithreading to properly create a sense of randomness and real-time fluctuations of market prices and transactions.
